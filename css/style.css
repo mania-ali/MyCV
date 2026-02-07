@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-radius: 10px;
+  padding: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: medium;
+}
+
+.header-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.header img {
+  width: 50px;
+  height: auto;
+  border-radius: 10px;
+}
+.one {
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: medium;
+  align-items: flex-start;
+  max-width: 1000px;
+  line-height: 1.6;
+  padding: 20px;
+}
+.two {
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: medium;
+  align-items: flex-start;
+  max-width: 1000px;
+  line-height: 1.6;
+  padding: 20px;
+}
+.three {
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: medium;
+  align-items: flex-start;
+  max-width: 1000px;
+  line-height: 1.6;
+  padding: 20px;
+}
+.four {
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: medium;
+  align-items: flex-start;
+  max-width: 1000px;
+  line-height: 1.6;
+  padding: 20px;
+}
+.five {
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: medium;
+  align-items: flex-start;
+  max-width: 1000px;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: medium;
+  padding: 10px;
+  align-items: center;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: 22px;
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: medium;
+  padding: 10px;
+  align-items: flex-end;
+  color: red;
+}
+
+body.dark-mode {
+  background-color: black;
+  color: white;
+}
+
+body.dark-mode .header {
+  background-color: black;
+}
+
+body.dark-mode .contact a {
+  color: white;
+}
+
+body.dark-mode .footer {
+  color: white;
+}
+
+body.dark-mode button {
+  background-color: white;
+  color: black;
+  border: none;
+}
