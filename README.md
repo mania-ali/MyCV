@@ -10,7 +10,8 @@ A responsive CV website built to showcase my professional background and skills.
 
 ## Live Link
 
-[Click here to view my Live CV](https://github.com/mania-ali)
+https://my-cv-theta-bay.vercel.app/
+https://github.com/mania-ali/MyCV
 
 ## Author Information
 
